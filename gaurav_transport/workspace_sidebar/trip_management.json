@@ -1,0 +1,29 @@
+{
+ "app": "gaurav_transport",
+ "creation": "2026-06-17 14:54:55.674874",
+ "docstatus": 0,
+ "doctype": "Workspace Sidebar",
+ "header_icon": "map-minus",
+ "idx": 2,
+ "items": [
+  {
+   "child": 0,
+   "collapsible": 1,
+   "icon": "map-pinned",
+   "indent": 0,
+   "keep_closed": 0,
+   "label": "Trip Management ",
+   "link_to": "GT Trip Management",
+   "link_type": "DocType",
+   "show_arrow": 0,
+   "type": "Link"
+  }
+ ],
+ "modified": "2026-06-18 17:18:40.840735",
+ "modified_by": "Administrator",
+ "module": "Gaurav Transport",
+ "name": "Trip Management",
+ "owner": "Administrator",
+ "standard": 1,
+ "title": "Trip Management"
+}

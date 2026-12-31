@@ -1,0 +1,29 @@
+{
+ "app": "gaurav_transport",
+ "creation": "2026-06-17 17:44:13.967960",
+ "docstatus": 0,
+ "doctype": "Workspace Sidebar",
+ "header_icon": "truck-electric",
+ "idx": 0,
+ "items": [
+  {
+   "child": 0,
+   "collapsible": 1,
+   "icon": "truck",
+   "indent": 0,
+   "keep_closed": 0,
+   "label": "Vehicle ",
+   "link_to": "GT Vehicle",
+   "link_type": "DocType",
+   "show_arrow": 0,
+   "type": "Link"
+  }
+ ],
+ "modified": "2026-06-17 17:45:14.569072",
+ "modified_by": "Administrator",
+ "module": "Gaurav Transport",
+ "name": "Vehicle Management",
+ "owner": "Administrator",
+ "standard": 1,
+ "title": "Vehicle Management"
+}

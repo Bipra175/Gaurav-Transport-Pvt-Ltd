@@ -1,0 +1,112 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-07-23 12:50:16.714714",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "fuel_purchase_date",
+  "previous_fuellitres",
+  "fuel_filledlitres",
+  "total_available_fuel",
+  "fuel_bill_attachment",
+  "column_break_iqdh",
+  "fuel_station",
+  "fuel_rate",
+  "fuel_amount",
+  "payment_made_to",
+  "remarks",
+  "is_used"
+ ],
+ "fields": [
+  {
+   "fieldname": "fuel_purchase_date",
+   "fieldtype": "Date",
+   "label": "Fuel Purchase Date"
+  },
+  {
+   "fieldname": "previous_fuellitres",
+   "fieldtype": "Float",
+   "label": "Previous Fuel(Litres)"
+  },
+  {
+   "fieldname": "fuel_filledlitres",
+   "fieldtype": "Float",
+   "label": "Fuel Filled(Litres)"
+  },
+  {
+   "fieldname": "total_available_fuel",
+   "fieldtype": "Float",
+   "label": "Total Available Fuel"
+  },
+  {
+   "fieldname": "fuel_bill_attachment",
+   "fieldtype": "Attach",
+   "label": "Fuel Bill Attachment"
+  },
+  {
+   "fieldname": "column_break_iqdh",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "fuel_station",
+   "fieldtype": "Link",
+   "label": "Fuel Station",
+   "options": "GT Fuel Station"
+  },
+  {
+   "fieldname": "fuel_rate",
+   "fieldtype": "Currency",
+   "label": "Fuel Rate"
+  },
+  {
+   "fieldname": "fuel_amount",
+   "fieldtype": "Currency",
+   "label": "Fuel Amount"
+  },
+  {
+   "fieldname": "payment_made_to",
+   "fieldtype": "Data",
+   "label": "Payment Made To"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_used",
+   "fieldtype": "Check",
+   "hidden": 1,
+   "label": "Is Used"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-08-03 15:37:23.958415",
+ "modified_by": "Administrator",
+ "module": "Gaurav Transport",
+ "name": "Trip Fuel Expenses",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

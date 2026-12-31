@@ -1,0 +1,88 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-06-26 15:12:49.329054",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "expense_information_section",
+  "expense_date",
+  "amount",
+  "payment_made_to",
+  "expense_bill_attachment",
+  "column_break_oorx",
+  "expense_type",
+  "payment_mode",
+  "bill_no",
+  "remarks"
+ ],
+ "fields": [
+  {
+   "fieldname": "expense_information_section",
+   "fieldtype": "Section Break",
+   "label": "Expense Information"
+  },
+  {
+   "fieldname": "expense_date",
+   "fieldtype": "Date",
+   "label": "Expense Date"
+  },
+  {
+   "fieldname": "column_break_oorx",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "expense_type",
+   "fieldtype": "Select",
+   "label": "Expense Type",
+   "options": "Driver Khuraki\nHelper Khuraki\nLoading Charge\nUnloading Charge\nToll Tax\nParking Charge\nPolice Checkpost\nRoad Permit Fee\nVehicle Washing\nVehicle Repair\nTyre Expense\nBattery Expense\nEngine Oil\nGrease & Lubricants\nSpare Parts\nTraffic Fine\nBroker Commission\nLabour Charge\nNight Allowance\nFood & Refreshment\nHotel & Lodging\nMobile & Communication\nDocument Renewal\nInsurance Expense\nMiscellaneous"
+  },
+  {
+   "fieldname": "amount",
+   "fieldtype": "Currency",
+   "label": "Amount"
+  },
+  {
+   "fieldname": "payment_made_to",
+   "fieldtype": "Data",
+   "label": "Payment Made To"
+  },
+  {
+   "fieldname": "expense_bill_attachment",
+   "fieldtype": "Attach",
+   "label": "Expense Bill Attachment"
+  },
+  {
+   "fieldname": "payment_mode",
+   "fieldtype": "Select",
+   "label": "Payment Mode",
+   "options": "Cash\nBank\neSewa\nKhalti\nCheque\nCredit"
+  },
+  {
+   "fieldname": "bill_no",
+   "fieldtype": "Data",
+   "label": "Bill/Invoice No."
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-06-26 15:23:58.129168",
+ "modified_by": "Administrator",
+ "module": "Gaurav Transport",
+ "name": "Trip Kharcha Expense",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

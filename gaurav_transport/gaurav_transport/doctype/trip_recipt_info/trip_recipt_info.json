@@ -1,0 +1,166 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:RI-{receipt_date_bs}-{vehicle_no_display}",
+ "creation": "2026-07-26 14:18:22.269312",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "receipt_information_section",
+  "receipt_date",
+  "vehicle",
+  "branch",
+  "receipt_date_bs",
+  "vehicle_no_display",
+  "customer_information_section",
+  "customer",
+  "column_break_zcga",
+  "bilty_no",
+  "payment_information_section",
+  "payment_mode",
+  "column_break_tatl",
+  "received_amount",
+  "received_by",
+  "additional_information_section",
+  "payment_attachment",
+  "remarks"
+ ],
+ "fields": [
+  {
+   "fieldname": "receipt_information_section",
+   "fieldtype": "Section Break",
+   "label": "Receipt Information"
+  },
+  {
+   "fieldname": "receipt_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Receipt Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "branch",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Branch",
+   "options": "Branch"
+  },
+  {
+   "fieldname": "customer_information_section",
+   "fieldtype": "Section Break",
+   "label": "Customer Information"
+  },
+  {
+   "fieldname": "customer",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Customer",
+   "options": "GT Customer"
+  },
+  {
+   "fieldname": "column_break_zcga",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "bilty_no",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Bilty No"
+  },
+  {
+   "fieldname": "payment_information_section",
+   "fieldtype": "Section Break",
+   "label": "Payment Information"
+  },
+  {
+   "fieldname": "payment_mode",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Payment Mode",
+   "options": "Cash\nBank\neSewa\nKhalti\nCheque\nCredit"
+  },
+  {
+   "fieldname": "column_break_tatl",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "received_amount",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Received Amount"
+  },
+  {
+   "fieldname": "received_by",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Received By",
+   "options": "GT Driver"
+  },
+  {
+   "fieldname": "additional_information_section",
+   "fieldtype": "Section Break",
+   "label": "Additional Information"
+  },
+  {
+   "fieldname": "payment_attachment",
+   "fieldtype": "Attach",
+   "in_list_view": 1,
+   "label": "Payment Attachment"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "Remarks"
+  },
+  {
+   "fieldname": "vehicle",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Vehicle",
+   "options": "GT Vehicle"
+  },
+  {
+   "fieldname": "receipt_date_bs",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Receipt Date BS",
+   "read_only": 1
+  },
+  {
+   "fieldname": "vehicle_no_display",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Vehicle No Display",
+   "read_only": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-08-03 13:07:02.382853",
+ "modified_by": "Administrator",
+ "module": "Gaurav Transport",
+ "name": "Trip Recipt Info",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

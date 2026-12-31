@@ -1,0 +1,70 @@
+{
+ "cards": [
+  {
+   "card": "Total Vehicles"
+  },
+  {
+   "card": "Total Drivers"
+  },
+  {
+   "card": "Total Customers"
+  },
+  {
+   "card": "Total Trips"
+  },
+  {
+   "card": "Started Trips"
+  },
+  {
+   "card": "Completed Trips"
+  },
+  {
+   "card": "Planned Trips"
+  },
+  {
+   "card": "Total Receipt"
+  },
+  {
+   "card": "Total Expense"
+  },
+  {
+   "card": "Net Profit"
+  },
+  {
+   "card": "Cash In Hand"
+  },
+  {
+   "card": "Total Receipt"
+  }
+ ],
+ "charts": [
+  {
+   "chart": "Trips By Status",
+   "width": "Half"
+  },
+  {
+   "chart": "Monthly Trip Trend",
+   "width": "Half"
+  },
+  {
+   "chart": "Trips By Driver",
+   "width": "Half"
+  },
+  {
+   "chart": "Trips By Vehicle",
+   "width": "Half"
+  }
+ ],
+ "creation": "2026-06-20 12:20:43.976304",
+ "dashboard_name": "Gaurav Transport  Dashboard",
+ "docstatus": 0,
+ "doctype": "Dashboard",
+ "idx": 0,
+ "is_default": 0,
+ "is_standard": 1,
+ "modified": "2026-06-21 12:04:44.010540",
+ "modified_by": "Administrator",
+ "module": "Gaurav Transport",
+ "name": "Gaurav Transport  Dashboard",
+ "owner": "Administrator"
+}

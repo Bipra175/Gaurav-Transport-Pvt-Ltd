@@ -1,0 +1,262 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:{booking_date_bs}-{vehicle_no_display}-{bilty_no}",
+ "creation": "2026-07-23 15:08:53.500829",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "booking_information_section",
+  "trip",
+  "bilty_no",
+  "branch",
+  "customer",
+  "column_break_mxzq",
+  "booking_date",
+  "booking_date_bs",
+  "sender_name",
+  "receiver_name",
+  "route_and_goods_details_section",
+  "from_location",
+  "weight",
+  "rate",
+  "booking_amount",
+  "payment_status",
+  "remarks",
+  "column_break_lobx",
+  "to_location",
+  "packages",
+  "goods_description",
+  "freight_and_payment_details_section",
+  "advance_amount",
+  "freight_amount",
+  "column_break_xfko",
+  "paid_amount",
+  "due_amount",
+  "booking_details_section",
+  "booking_status",
+  "is_used",
+  "vehicle_no_display"
+ ],
+ "fields": [
+  {
+   "fieldname": "booking_information_section",
+   "fieldtype": "Section Break",
+   "label": "Booking Information"
+  },
+  {
+   "fieldname": "bilty_no",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Bilty No",
+   "reqd": 1
+  },
+  {
+   "fieldname": "customer",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Customer",
+   "options": "GT Customer",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_mxzq",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "sender_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Sender Name"
+  },
+  {
+   "fieldname": "receiver_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Receiver Name"
+  },
+  {
+   "fieldname": "route_and_goods_details_section",
+   "fieldtype": "Section Break",
+   "label": "Route and Goods Details"
+  },
+  {
+   "fieldname": "from_location",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "From Location",
+   "options": "Location"
+  },
+  {
+   "fieldname": "packages",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Packages"
+  },
+  {
+   "fieldname": "weight",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Weight"
+  },
+  {
+   "fieldname": "booking_amount",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Booking Amount",
+   "read_only": 1
+  },
+  {
+   "fieldname": "payment_status",
+   "fieldtype": "Select",
+   "label": "Payment Status",
+   "options": "Pending\nPartial\nPaid"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks"
+  },
+  {
+   "fieldname": "column_break_lobx",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "to_location",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "To Location",
+   "options": "Location"
+  },
+  {
+   "fieldname": "goods_description",
+   "fieldtype": "Small Text",
+   "label": "Goods Description"
+  },
+  {
+   "fieldname": "freight_and_payment_details_section",
+   "fieldtype": "Section Break",
+   "label": "Freight and Payment Details"
+  },
+  {
+   "fieldname": "freight_amount",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Freight Amount"
+  },
+  {
+   "fieldname": "paid_amount",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Paid Amount"
+  },
+  {
+   "fieldname": "column_break_xfko",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "due_amount",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Due Amount"
+  },
+  {
+   "fieldname": "booking_details_section",
+   "fieldtype": "Section Break",
+   "label": "Booking Details"
+  },
+  {
+   "fieldname": "booking_status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Booking Status",
+   "options": "Booked\nIn Transit\nDelivered\nCancelled"
+  },
+  {
+   "fieldname": "branch",
+   "fieldtype": "Link",
+   "label": "Branch",
+   "options": "Branch",
+   "reqd": 1
+  },
+  {
+   "fieldname": "booking_date",
+   "fieldtype": "Date",
+   "label": "Booking Date"
+  },
+  {
+   "fieldname": "advance_amount",
+   "fieldtype": "Currency",
+   "label": "Advance Amount"
+  },
+  {
+   "fieldname": "trip",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Trip",
+   "options": "GT Trip Management"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_used",
+   "fieldtype": "Check",
+   "hidden": 1,
+   "label": "Is Used"
+  },
+  {
+   "fetch_from": "vehicle_link.vehicle_no",
+   "fetch_if_empty": 1,
+   "fieldname": "vehicle_no_display",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Vehicle No Display",
+   "read_only": 1
+  },
+  {
+   "fieldname": "booking_date_bs",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Booking Date BS",
+   "read_only": 1
+  },
+  {
+   "fieldname": "rate",
+   "fieldtype": "Currency",
+   "label": "Rate"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-08-03 12:51:11.301448",
+ "modified_by": "Administrator",
+ "module": "Gaurav Transport",
+ "name": "Trip Booking Information",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

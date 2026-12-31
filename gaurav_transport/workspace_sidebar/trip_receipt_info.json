@@ -1,0 +1,26 @@
+{
+ "app": "gaurav_transport",
+ "creation": "2026-07-26 13:26:43.923020",
+ "docstatus": 0,
+ "doctype": "Workspace Sidebar",
+ "idx": 0,
+ "items": [
+  {
+   "child": 0,
+   "collapsible": 1,
+   "indent": 0,
+   "keep_closed": 0,
+   "label": "Trip Receipt Info",
+   "link_to": "Trip Recipt Info",
+   "link_type": "DocType",
+   "show_arrow": 0,
+   "type": "Link"
+  }
+ ],
+ "modified": "2026-07-26 14:27:30.796913",
+ "modified_by": "Administrator",
+ "name": "Trip Receipt Info",
+ "owner": "Administrator",
+ "standard": 1,
+ "title": "Trip Receipt Info"
+}

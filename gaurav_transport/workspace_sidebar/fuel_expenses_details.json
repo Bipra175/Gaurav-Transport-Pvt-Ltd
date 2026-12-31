@@ -1,0 +1,29 @@
+{
+ "app": "gaurav_transport",
+ "creation": "2026-07-23 12:49:22.517840",
+ "docstatus": 0,
+ "doctype": "Workspace Sidebar",
+ "header_icon": "fuel",
+ "idx": 0,
+ "items": [
+  {
+   "child": 0,
+   "collapsible": 1,
+   "icon": "fuel",
+   "indent": 0,
+   "keep_closed": 0,
+   "label": "Fuel Expenses Details",
+   "link_to": "Trip Fuel Expenses",
+   "link_type": "DocType",
+   "show_arrow": 0,
+   "type": "Link"
+  }
+ ],
+ "modified": "2026-07-29 17:12:45.211776",
+ "modified_by": "Administrator",
+ "module": "Gaurav Transport",
+ "name": "Fuel Expenses Details",
+ "owner": "Administrator",
+ "standard": 1,
+ "title": "Fuel Expenses Details"
+}

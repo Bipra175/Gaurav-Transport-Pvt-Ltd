@@ -1,0 +1,142 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:GD-{#####}-{YYYY}-{MM}-{DD}",
+ "creation": "2026-06-17 17:54:17.721302",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "driver_information_section",
+  "driver_name",
+  "phone_no",
+  "column_break_bdbb",
+  "address",
+  "status",
+  "license_information_section",
+  "license_no",
+  "license_expiry_date",
+  "license_copy",
+  "assignment_information_section",
+  "assigned_vehicle",
+  "additional_information_section",
+  "remarks",
+  "linked_employee"
+ ],
+ "fields": [
+  {
+   "fieldname": "driver_information_section",
+   "fieldtype": "Section Break",
+   "label": "Driver Information"
+  },
+  {
+   "fieldname": "driver_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Driver Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "phone_no",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Phone No"
+  },
+  {
+   "fieldname": "column_break_bdbb",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "address",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "Address"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Status",
+   "options": "Active\nInactive\nOn Leave\nSuspended"
+  },
+  {
+   "fieldname": "license_information_section",
+   "fieldtype": "Section Break",
+   "label": "License Information"
+  },
+  {
+   "fieldname": "license_no",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "License No"
+  },
+  {
+   "fieldname": "license_expiry_date",
+   "fieldtype": "Date",
+   "label": "License Expiry Date"
+  },
+  {
+   "fieldname": "license_copy",
+   "fieldtype": "Attach",
+   "label": "License Copy"
+  },
+  {
+   "fieldname": "assignment_information_section",
+   "fieldtype": "Section Break",
+   "label": "Assignment Information"
+  },
+  {
+   "fieldname": "assigned_vehicle",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Assigned Vehicle",
+   "options": "GT Vehicle"
+  },
+  {
+   "fieldname": "additional_information_section",
+   "fieldtype": "Section Break",
+   "label": "Additional Information"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks"
+  },
+  {
+   "fieldname": "linked_employee",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "label": "Linked Employee",
+   "options": "Employee"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-08-07 13:29:45.664540",
+ "modified_by": "Administrator",
+ "module": "Gaurav Transport",
+ "name": "GT Driver",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "show_title_field_in_link": 1,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "driver_name"
+}

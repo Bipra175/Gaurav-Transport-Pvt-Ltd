@@ -1,0 +1,179 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:GV-{#####}-{YYYY}-{MM}-{DD}",
+ "creation": "2026-06-17 17:25:06.756233",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "vehicle_information_section",
+  "vehicle_no",
+  "vehicle_type",
+  "column_break_rhkz",
+  "vehicle_model",
+  "status",
+  "owner_information_section",
+  "owner_type",
+  "owner_name",
+  "owner_phone_no",
+  "vehicle_documents_section",
+  "insurance_company",
+  "insurance_expiry_date",
+  "insurance_copy",
+  "road_tax_expiry_date",
+  "column_break_ielw",
+  "permit_expiry_date",
+  "route_permit_copy",
+  "bill_book_no",
+  "blue_book_copy",
+  "additional_information_section",
+  "remarks"
+ ],
+ "fields": [
+  {
+   "fieldname": "vehicle_information_section",
+   "fieldtype": "Section Break",
+   "label": "Vehicle Information"
+  },
+  {
+   "fieldname": "vehicle_no",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Vehicle No"
+  },
+  {
+   "fieldname": "vehicle_type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Vehicle Type",
+   "options": "Truck\nMini Truck\nPickup\nTrailer\nContainer\nOther"
+  },
+  {
+   "fieldname": "column_break_rhkz",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "vehicle_model",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Vehicle Model"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Status",
+   "options": "Active\nInactive\nUnder Maintenance"
+  },
+  {
+   "fieldname": "owner_information_section",
+   "fieldtype": "Section Break",
+   "label": "Owner Information"
+  },
+  {
+   "fieldname": "owner_type",
+   "fieldtype": "Select",
+   "label": "Owner Type",
+   "options": "Company\nAttached"
+  },
+  {
+   "fieldname": "owner_name",
+   "fieldtype": "Data",
+   "label": "Owner Name"
+  },
+  {
+   "fieldname": "owner_phone_no",
+   "fieldtype": "Data",
+   "label": "Owner Phone No"
+  },
+  {
+   "fieldname": "vehicle_documents_section",
+   "fieldtype": "Section Break",
+   "label": "Vehicle Documents"
+  },
+  {
+   "fieldname": "insurance_expiry_date",
+   "fieldtype": "Date",
+   "label": "Insurance Expiry Date"
+  },
+  {
+   "fieldname": "insurance_copy",
+   "fieldtype": "Attach",
+   "label": "Insurance Copy"
+  },
+  {
+   "fieldname": "road_tax_expiry_date",
+   "fieldtype": "Date",
+   "label": "Road Tax Expiry Date"
+  },
+  {
+   "fieldname": "column_break_ielw",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "permit_expiry_date",
+   "fieldtype": "Date",
+   "label": "Permit Expiry Date"
+  },
+  {
+   "fieldname": "route_permit_copy",
+   "fieldtype": "Attach",
+   "label": "Route Permit Copy"
+  },
+  {
+   "fieldname": "blue_book_copy",
+   "fieldtype": "Attach",
+   "label": "Blue Book Copy"
+  },
+  {
+   "fieldname": "additional_information_section",
+   "fieldtype": "Section Break",
+   "label": "Additional Information"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks"
+  },
+  {
+   "fieldname": "insurance_company",
+   "fieldtype": "Data",
+   "label": "Insurance Company"
+  },
+  {
+   "fieldname": "bill_book_no",
+   "fieldtype": "Data",
+   "label": "Bill Book No"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-06-21 14:15:01.829563",
+ "modified_by": "Administrator",
+ "module": "Gaurav Transport",
+ "name": "GT Vehicle",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "show_title_field_in_link": 1,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "vehicle_no"
+}

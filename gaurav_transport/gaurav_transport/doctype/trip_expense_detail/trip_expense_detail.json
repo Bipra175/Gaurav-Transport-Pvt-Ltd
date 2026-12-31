@@ -1,0 +1,95 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-06-18 15:51:23.685928",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "expense_information_section",
+  "expense_type",
+  "column_break_urxl",
+  "expense_date",
+  "expense_details_section",
+  "amount",
+  "column_break_kvos",
+  "paid_to",
+  "bill_attachment",
+  "remarks"
+ ],
+ "fields": [
+  {
+   "fieldname": "expense_information_section",
+   "fieldtype": "Section Break",
+   "label": "Expense Information"
+  },
+  {
+   "fieldname": "expense_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Expense Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "expense_type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Expense Type",
+   "options": "Maintenance\nToll Tax\nParking Charge\nVehicle Repair\nTyre Expense\nPolice Checkpost\nRoad Permit Fee\nVehicle Washing\nBattery Expense\nEngine Oil\nGrease & Lubricants\nSpare Parts\nTraffic Fine\nLabour Charge\nNight Allowance\nFood & Refreshment\nHotel & Lodging\nMobile & Communication\nDocument Renewal\nInsurance Expense\nRecovery Charge\nMiscellaneous",
+   "reqd": 1
+  },
+  {
+   "fieldname": "expense_details_section",
+   "fieldtype": "Section Break",
+   "label": "Expense Details"
+  },
+  {
+   "fieldname": "amount",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Amount",
+   "reqd": 1
+  },
+  {
+   "fieldname": "paid_to",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Paid To"
+  },
+  {
+   "fieldname": "bill_attachment",
+   "fieldtype": "Attach",
+   "in_list_view": 1,
+   "label": "Bill Attachment"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "Remarks"
+  },
+  {
+   "fieldname": "column_break_urxl",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_kvos",
+   "fieldtype": "Column Break"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-06-29 23:18:28.055568",
+ "modified_by": "Administrator",
+ "module": "Gaurav Transport",
+ "name": "Trip Expense Detail",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

@@ -1,0 +1,183 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-06-26 14:07:01.520583",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "fuel_expense_information_section",
+  "fuel_expense_entry",
+  "vehicle",
+  "fuel_purchase_date",
+  "previous_fuel_litres",
+  "fuel_filled_litres",
+  "total_available_fuel",
+  "attachment",
+  "column_break_qmfx",
+  "fuel_station",
+  "bill_date",
+  "bill_no",
+  "fuel_rate",
+  "fuel_amount",
+  "payment_made_to",
+  "remarks",
+  "bill_date_bs"
+ ],
+ "fields": [
+  {
+   "fieldname": "fuel_expense_information_section",
+   "fieldtype": "Section Break",
+   "label": "Fuel Expense Information"
+  },
+  {
+   "fetch_from": "fuel_expense_entry.fuel_purchase_date",
+   "fetch_if_empty": 1,
+   "fieldname": "fuel_purchase_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Fuel Purchase Date",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "fuel_expense_entry.previous_fuellitres",
+   "fetch_if_empty": 1,
+   "fieldname": "previous_fuel_litres",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Starting Fuel(Litres)",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "fuel_expense_entry.fuel_filledlitres",
+   "fetch_if_empty": 1,
+   "fieldname": "fuel_filled_litres",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Fuel Filled (Litres)",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "fuel_expense_entry.total_available_fuel",
+   "fetch_if_empty": 1,
+   "fieldname": "total_available_fuel",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Total Available Fuel",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "fuel_expense_entry.fuel_station",
+   "fetch_if_empty": 1,
+   "fieldname": "fuel_station",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Fuel Station",
+   "options": "GT Fuel Station",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_qmfx",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "fuel_expense_entry.fuel_rate",
+   "fetch_if_empty": 1,
+   "fieldname": "fuel_rate",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Fuel Rate",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "fuel_expense_entry.fuel_amount",
+   "fetch_if_empty": 1,
+   "fieldname": "fuel_amount",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Fuel Amount",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "fuel_expense_entry.fuel_bill_attachment",
+   "fetch_if_empty": 1,
+   "fieldname": "attachment",
+   "fieldtype": "Attach",
+   "in_list_view": 1,
+   "label": "Fuel Bill Attachment",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "fuel_expense_entry.remarks",
+   "fetch_if_empty": 1,
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "Remarks",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "fuel_expense_entry.payment_made_to",
+   "fetch_if_empty": 1,
+   "fieldname": "payment_made_to",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Payment Made To",
+   "read_only": 1
+  },
+  {
+   "fieldname": "fuel_expense_entry",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Fuel Expense Entry",
+   "options": "Trip Fuel Expenses"
+  },
+  {
+   "fetch_from": "fuel_expense_entry.custom_vehicle",
+   "fetch_if_empty": 1,
+   "fieldname": "vehicle",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Vehicle",
+   "options": "GT Vehicle",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "fuel_expense_entry.custom_bill_date",
+   "fetch_if_empty": 1,
+   "fieldname": "bill_date",
+   "fieldtype": "Date",
+   "label": "Bill Date"
+  },
+  {
+   "fetch_from": "fuel_expense_entry.custom_bill_no",
+   "fetch_if_empty": 1,
+   "fieldname": "bill_no",
+   "fieldtype": "Data",
+   "label": "Bill No"
+  },
+  {
+   "fetch_from": "fuel_expense_entry.custom_bill_date_bs",
+   "fetch_if_empty": 1,
+   "fieldname": "bill_date_bs",
+   "fieldtype": "Data",
+   "label": "Bill Date BS",
+   "read_only": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-08-09 10:41:26.913988",
+ "modified_by": "Administrator",
+ "module": "Gaurav Transport",
+ "name": "Trip Fuel Expense",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

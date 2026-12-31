@@ -1,0 +1,434 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:trip_id",
+ "creation": "2026-06-18 16:18:23.339830",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_5cn9",
+  "trip_id",
+  "branch",
+  "vehicle",
+  "trip_date",
+  "add_trip",
+  "column_break_nbwa",
+  "trip_start_date",
+  "trip_end_date",
+  "jach_pass",
+  "route_permit",
+  "blue_book",
+  "column_break_idqv",
+  "trip_status",
+  "remarks",
+  "route_information_section",
+  "route_details",
+  "distance_information_section",
+  "starting_km",
+  "column_break_xbuc",
+  "ending_km",
+  "column_break_dewb",
+  "total_km",
+  "fuel_information_section",
+  "previous_fuel_litres",
+  "closing_fuel_litres",
+  "column_break_udbk",
+  "fuel_quantity",
+  "average_kmlitre",
+  "column_break_zraw",
+  "fuel_consumed_litres",
+  "section_break_rrty",
+  "fuel_expense_details",
+  "diesel_fill",
+  "trip_booking_information_section",
+  "booking_details",
+  "trip_receipt_information_section",
+  "receipt_details",
+  "dhuwani_sarkari_kar_information_section",
+  "dhuwani_sarkari_kar_details",
+  "loading__unloading_information_section",
+  "loading__unloading_details",
+  "driver_expense_information_section",
+  "driver_expense_details",
+  "helper_expense_information_section",
+  "helper_expense_details",
+  "commission_information_section",
+  "commission_details",
+  "trip_expense_information_section",
+  "expense_details",
+  "summary_information_section",
+  "total_expense",
+  "total_booking_amount",
+  "due_amount",
+  "column_break_lnyz",
+  "total_receipt",
+  "net_profit",
+  "cash_in_hand",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_5cn9",
+   "fieldtype": "Section Break",
+   "label": "Trip Information"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "GT Trip Management",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "trip_id",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Trip ID",
+   "read_only": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "trip_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Trip Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "branch",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Branch",
+   "options": "Branch",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_idqv",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "vehicle",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Vehicle",
+   "options": "GT Vehicle",
+   "reqd": 1
+  },
+  {
+   "fieldname": "trip_status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Trip Status",
+   "options": "Planned\nStarted\nCompleted\nCancelled"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks"
+  },
+  {
+   "fieldname": "trip_expense_information_section",
+   "fieldtype": "Section Break",
+   "label": "Other Expense Information"
+  },
+  {
+   "fieldname": "expense_details",
+   "fieldtype": "Table",
+   "label": "Other Expense Details",
+   "options": "Trip Expense Detail"
+  },
+  {
+   "fieldname": "trip_receipt_information_section",
+   "fieldtype": "Section Break",
+   "label": "Trip Receipt Information"
+  },
+  {
+   "fieldname": "receipt_details",
+   "fieldtype": "Table",
+   "label": "Receipt Details",
+   "options": "Trip Receipt Detail"
+  },
+  {
+   "fieldname": "trip_booking_information_section",
+   "fieldtype": "Section Break",
+   "label": "Trip Booking Information"
+  },
+  {
+   "fieldname": "booking_details",
+   "fieldtype": "Table",
+   "label": "Booking Details",
+   "options": "Trip Booking Detail"
+  },
+  {
+   "fieldname": "summary_information_section",
+   "fieldtype": "Section Break",
+   "label": "Summary Information"
+  },
+  {
+   "fieldname": "total_expense",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Total Expense",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_lnyz",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "total_receipt",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Total Receipt",
+   "read_only": 1
+  },
+  {
+   "fieldname": "net_profit",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Net Profit",
+   "read_only": 1
+  },
+  {
+   "fieldname": "total_booking_amount",
+   "fieldtype": "Currency",
+   "label": "Total Booking Amount",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cash_in_hand",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Cash In Hand",
+   "read_only": 1
+  },
+  {
+   "fieldname": "trip_start_date",
+   "fieldtype": "Date",
+   "label": "Trip Start Date "
+  },
+  {
+   "fieldname": "trip_end_date",
+   "fieldtype": "Date",
+   "label": "Trip End Date    "
+  },
+  {
+   "fieldname": "starting_km",
+   "fieldtype": "Float",
+   "label": "Starting KM"
+  },
+  {
+   "fieldname": "ending_km",
+   "fieldtype": "Float",
+   "label": "Ending KM   "
+  },
+  {
+   "fieldname": "total_km",
+   "fieldtype": "Float",
+   "label": "Total KM  ",
+   "read_only": 1
+  },
+  {
+   "fieldname": "fuel_information_section",
+   "fieldtype": "Section Break",
+   "label": "Fuel Information"
+  },
+  {
+   "fieldname": "fuel_quantity",
+   "fieldtype": "Float",
+   "label": "Fuel Quantity  "
+  },
+  {
+   "fieldname": "column_break_udbk",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "distance_information_section",
+   "fieldtype": "Section Break",
+   "label": "Distance Information"
+  },
+  {
+   "fieldname": "route_information_section",
+   "fieldtype": "Section Break",
+   "label": "Route Information"
+  },
+  {
+   "fieldname": "route_details",
+   "fieldtype": "Table",
+   "label": "Route Details",
+   "options": "Trip Route Detail"
+  },
+  {
+   "bold": 1,
+   "fieldname": "add_trip",
+   "fieldtype": "Button",
+   "label": "+ Add Trip"
+  },
+  {
+   "fieldname": "previous_fuel_litres",
+   "fieldtype": "Float",
+   "label": "Previous Fuel (Litres)"
+  },
+  {
+   "fieldname": "closing_fuel_litres",
+   "fieldtype": "Float",
+   "label": "Closing Fuel (Litres)"
+  },
+  {
+   "fieldname": "fuel_consumed_litres",
+   "fieldtype": "Float",
+   "label": "Fuel Consumed (Litres)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "average_kmlitre",
+   "fieldtype": "Float",
+   "label": "Average KM/Litre",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_xbuc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_nbwa",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_dewb",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_zraw",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "due_amount",
+   "fieldtype": "Currency",
+   "label": "Due Amount"
+  },
+  {
+   "fieldname": "section_break_rrty",
+   "fieldtype": "Section Break",
+   "label": "Fuel Expense Information"
+  },
+  {
+   "fieldname": "fuel_expense_details",
+   "fieldtype": "Table",
+   "label": "Fuel Expense Details",
+   "options": "Trip Fuel Expense"
+  },
+  {
+   "fieldname": "dhuwani_sarkari_kar_information_section",
+   "fieldtype": "Section Break",
+   "label": "Dhuwani Sarkari Kar Information"
+  },
+  {
+   "fieldname": "dhuwani_sarkari_kar_details",
+   "fieldtype": "Table",
+   "label": "Dhuwani Sarkari Kar Details",
+   "options": "GT Dhuwani Sarkari Kar"
+  },
+  {
+   "fieldname": "loading__unloading_information_section",
+   "fieldtype": "Section Break",
+   "label": "Loading / Unloading Information"
+  },
+  {
+   "fieldname": "loading__unloading_details",
+   "fieldtype": "Table",
+   "label": "Loading / Unloading Details",
+   "options": "GT Loading Unloading"
+  },
+  {
+   "fieldname": "driver_expense_information_section",
+   "fieldtype": "Section Break",
+   "label": "Driver Expense Information"
+  },
+  {
+   "fieldname": "driver_expense_details",
+   "fieldtype": "Table",
+   "label": "Driver Expense Details",
+   "options": "GT Driver Expense"
+  },
+  {
+   "fieldname": "helper_expense_information_section",
+   "fieldtype": "Section Break",
+   "label": "Helper Expense Information"
+  },
+  {
+   "fieldname": "helper_expense_details",
+   "fieldtype": "Table",
+   "label": "Helper Expense Details",
+   "options": "GT Helper Expense"
+  },
+  {
+   "fieldname": "commission_information_section",
+   "fieldtype": "Section Break",
+   "label": "Commission Information"
+  },
+  {
+   "fieldname": "commission_details",
+   "fieldtype": "Table",
+   "label": "Commission Details",
+   "options": "GT Commission"
+  },
+  {
+   "fieldname": "jach_pass",
+   "fieldtype": "Data",
+   "label": "Jach Pass"
+  },
+  {
+   "fieldname": "route_permit",
+   "fieldtype": "Data",
+   "label": "Route Permit"
+  },
+  {
+   "fieldname": "blue_book",
+   "fieldtype": "Data",
+   "label": "Blue Book"
+  },
+  {
+   "fieldname": "diesel_fill",
+   "fieldtype": "Table",
+   "label": "Diesel Fill",
+   "options": "Diesel Fill"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-08-03 15:40:06.200363",
+ "modified_by": "Administrator",
+ "module": "Gaurav Transport",
+ "name": "GT Trip Management",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "cancel": 1,
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "trip_id",
+ "track_changes": 1
+}

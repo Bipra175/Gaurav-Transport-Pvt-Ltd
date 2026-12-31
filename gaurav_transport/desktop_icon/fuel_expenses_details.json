@@ -1,0 +1,25 @@
+{
+ "app": "gaurav_transport",
+ "bg_color": "gray",
+ "creation": "2026-07-23 12:49:22.555268",
+ "docstatus": 0,
+ "doctype": "Desktop Icon",
+ "hidden": 0,
+ "icon_image": "/files/Gas Station.png",
+ "icon_type": "Link",
+ "idx": 0,
+ "label": "Fuel Expenses Details",
+ "link_to": "Fuel Expenses Details",
+ "link_type": "Workspace Sidebar",
+ "modified": "2026-08-02 13:58:20.553907",
+ "modified_by": "Administrator",
+ "name": "Fuel Expenses Details",
+ "owner": "Administrator",
+ "restrict_removal": 0,
+ "roles": [
+  {
+   "role": "All"
+  }
+ ],
+ "standard": 1
+}

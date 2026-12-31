@@ -1,0 +1,29 @@
+{
+ "app": "gaurav_transport",
+ "creation": "2026-06-17 20:50:11.625468",
+ "docstatus": 0,
+ "doctype": "Workspace Sidebar",
+ "header_icon": "user-star",
+ "idx": 0,
+ "items": [
+  {
+   "child": 0,
+   "collapsible": 1,
+   "icon": "users",
+   "indent": 0,
+   "keep_closed": 0,
+   "label": "GT_Customer",
+   "link_to": "GT Customer",
+   "link_type": "DocType",
+   "show_arrow": 0,
+   "type": "Link"
+  }
+ ],
+ "modified": "2026-06-17 20:51:19.012441",
+ "modified_by": "Administrator",
+ "module": "Gaurav Transport",
+ "name": "GT_Customer",
+ "owner": "Administrator",
+ "standard": 1,
+ "title": "GT_Customer"
+}

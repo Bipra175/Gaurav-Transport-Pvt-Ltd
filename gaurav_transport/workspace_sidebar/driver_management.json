@@ -1,0 +1,29 @@
+{
+ "app": "gaurav_transport",
+ "creation": "2026-06-17 14:53:43.881932",
+ "docstatus": 0,
+ "doctype": "Workspace Sidebar",
+ "header_icon": "circle-user-round",
+ "idx": 2,
+ "items": [
+  {
+   "child": 0,
+   "collapsible": 1,
+   "icon": "circle-user-round",
+   "indent": 0,
+   "keep_closed": 0,
+   "label": "Driver Management",
+   "link_to": "GT Driver",
+   "link_type": "DocType",
+   "show_arrow": 0,
+   "type": "Link"
+  }
+ ],
+ "modified": "2026-06-17 18:06:34.355280",
+ "modified_by": "Administrator",
+ "module": "Gaurav Transport",
+ "name": "Driver Management",
+ "owner": "Administrator",
+ "standard": 1,
+ "title": "Driver Management"
+}

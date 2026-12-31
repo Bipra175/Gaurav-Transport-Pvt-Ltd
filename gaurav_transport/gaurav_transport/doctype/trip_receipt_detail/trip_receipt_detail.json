@@ -1,0 +1,174 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-06-18 16:01:18.438095",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "receipt_information_section",
+  "column_break_ynll",
+  "trip_receipt_info",
+  "receipt_date",
+  "branch",
+  "receipt_date_bs",
+  "customer_information_section",
+  "customer",
+  "column_break_jfhu",
+  "bilty_no",
+  "payment_information_section",
+  "payment_mode",
+  "column_break_nccl",
+  "received_amount",
+  "received_by",
+  "additional_information_section",
+  "payment_attachment",
+  "remarks"
+ ],
+ "fields": [
+  {
+   "fieldname": "receipt_information_section",
+   "fieldtype": "Section Break",
+   "label": "Receipt Information"
+  },
+  {
+   "fetch_from": "trip_receipt_info.receipt_date",
+   "fetch_if_empty": 1,
+   "fieldname": "receipt_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Receipt Date",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "customer_information_section",
+   "fieldtype": "Section Break",
+   "label": "Customer Information"
+  },
+  {
+   "fetch_from": "trip_receipt_info.customer",
+   "fetch_if_empty": 1,
+   "fieldname": "customer",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Customer",
+   "options": "GT Customer",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "fetch_from": "trip_receipt_info.bilty_no",
+   "fieldname": "bilty_no",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Bilty No",
+   "read_only": 1
+  },
+  {
+   "fieldname": "payment_information_section",
+   "fieldtype": "Section Break",
+   "label": "Payment Information"
+  },
+  {
+   "fetch_from": "trip_receipt_info.payment_mode",
+   "fieldname": "payment_mode",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Payment Mode",
+   "options": "Cash\nBank\neSewa\nKhalti\nCheque\nCredit",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "trip_receipt_info.received_amount",
+   "fetch_if_empty": 1,
+   "fieldname": "received_amount",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Received Amount",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "fetch_from": "trip_receipt_info.received_by",
+   "fetch_if_empty": 1,
+   "fieldname": "received_by",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Received By"
+  },
+  {
+   "fieldname": "additional_information_section",
+   "fieldtype": "Section Break",
+   "label": "Additional Information"
+  },
+  {
+   "fetch_from": "trip_receipt_info.payment_attachment",
+   "fetch_if_empty": 1,
+   "fieldname": "payment_attachment",
+   "fieldtype": "Attach",
+   "in_list_view": 1,
+   "label": "Payment Attachment"
+  },
+  {
+   "fetch_from": "trip_receipt_info.remarks",
+   "fetch_if_empty": 1,
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "Remarks"
+  },
+  {
+   "fieldname": "column_break_ynll",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_jfhu",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_nccl",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "trip_receipt_info.branch",
+   "fetch_if_empty": 1,
+   "fieldname": "branch",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Branch",
+   "options": "Branch",
+   "read_only": 1
+  },
+  {
+   "fieldname": "trip_receipt_info",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Trip Receipt Info",
+   "options": "Trip Recipt Info"
+  },
+  {
+   "fetch_from": "trip_receipt_info.receipt_date_bs",
+   "fetch_if_empty": 1,
+   "fieldname": "receipt_date_bs",
+   "fieldtype": "Data",
+   "label": "Receipt date BS",
+   "read_only": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-08-03 16:53:23.034125",
+ "modified_by": "Administrator",
+ "module": "Gaurav Transport",
+ "name": "Trip Receipt Detail",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}
